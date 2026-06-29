@@ -122,7 +122,7 @@ export const MOCK_MENU: MenuItem[] = [
     preparationTimeMinutes: 8,
     available: true,
     isVegetarian: true,
-    imageUrl: "https://images.unsplash.com/photo-1606491048802-8342506d6471?w=600&q=80",
+    imageUrl: "https://s.yimg.com/zb/imgv1/dbb270cb-12d1-3017-a1d8-b8dff6c91094/t_500x300",
   },
   {
     id: "m-011",
@@ -167,7 +167,7 @@ export const MOCK_MENU: MenuItem[] = [
     preparationTimeMinutes: 3,
     available: true,
     isVegetarian: true,
-    imageUrl: "https://images.unsplash.com/photo-1571805341302-f857805f4626?w=600&q=80",
+    imageUrl: "https://tse2.mm.bing.net/th/id/OIP.Yp-RD_IndRG6Ou8TSPaw1gHaLH?pid=Api&P=0&h=180",
   },
   {
     id: "m-015",
